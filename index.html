@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramo Para Ari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="header">
+            <h1 class="title">Para <span class="name" id="nombreChica">[Su Nombre]</span></h1>
+            <p class="subtitle">Espero que te guste este ramo :3</p>
+        </header>
+
+        <!-- Contenedor del ramo -->
+        <div class="bouquet-container" id="bouquetContainer">
+            <!-- Las flores se generan aquí con JS -->
+        </div>
+
+        <!-- Jarrón -->
+        <div class="vase">
+            <div class="vase-top"></div>
+            <div class="vase-body"></div>
+        </div>
+
+        <!-- Controles -->
+        <div class="controls">
+            <button class="btn" onclick="animateFlowers()">🌺 Animar fondo</button>
+            <button class="btn" onclick="showMessage()">💌 Mensaje</button>
+            <button class="btn" onclick="changeArrangement()">🔄 Nuevo Diseño</button>
+        </div>
+
+        <!-- Mensaje -->
+        <div class="message-overlay" id="messageOverlay">
+            <div class="message-card">
+                <span class="close-btn" onclick="hideMessage()">&times;</span>
+                <h2>¡Hola!</h2>
+                <p id="personalMessage"></p>
+                <div class="signature">- Con cariño, Cristian</div>
+            </div>
+        </div>
+
+        <!-- Efectos -->
+        <div class="particles" id="particles"></div>
+    </div>
+    <audio id="starSound" src="polvodeestrellas.mp3" preload="auto"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
